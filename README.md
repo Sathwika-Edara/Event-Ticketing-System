@@ -50,20 +50,6 @@ Upon a successful purchase, the system generates a **unique PDF ticket with a QR
 
 ---
 
-## 🧠 Expected Learnings & Concepts Covered
-
-- Integrating **Stripe Payment Gateway**
-- Handling **webhooks** from third-party services
-- **Transactional integrity** (payment → ticket creation flow)
-- Preventing ticket overselling using database-level locking
-- Generating **PDFs and QR codes** on the server
-- Role-based access control (RBAC)
-- Secure backend architecture
-- Designing scalable REST APIs
-- Building real-world backend systems
-
----
-
 ## 🛠️ Tech Stack
 
 ### Backend
